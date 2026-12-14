@@ -1,0 +1,22 @@
+gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,"Ô tô hatchback đen đỗ lề trái hướng cùng chiều (x=15.5, y=6.0)",0,12,Vũ Văn Thắng
+2,Car,"Ô tô đen nhỏ Mercedes A-Class đỗ lề trái hướng ngược chiều (x=23.2, y=6.5)",0,19,Vũ Văn Thắng
+3,Cyclist,"Người đi xe đạp nữ chạy ngược chiều sát lề trái (x=29.5→16.2, y=4.2→3.9)",0,13,Vũ Văn Thắng
+4,Van,"Xe van xanh lam KA-GY-199 chạy ngược chiều làn trái (x=39.6→20.2, y=3.5→4.0)",1,22,Vũ Văn Thắng
+5,Truck,"Xe buýt trắng đỏ chạy cùng chiều phía trước (x=27.4→48.7, y=0.3→0.2)",0,24,Vũ Văn Thắng
+6,Pedestrian,"Người đi bộ áo xám tóc vàng đi trên vỉa hè trái (x=20.9→24.7, y=8.2→8.5)",0,17,Vũ Văn Thắng
+7,Pedestrian,"Người đi bộ áo khoác đen đi trên vỉa hè trái cạnh #6 (x=20.8→24.7, y=8.4→8.8)",0,17,Vũ Văn Thắng
+8,Pedestrian,"Người đi bộ áo phông trắng đi về phía trước vỉa hè phải (x=11.8→15.8, y=-5.0→-5.1)",0,11,Vũ Văn Thắng
+9,Pedestrian,"Người đi bộ áo khoác đen đi cạnh #8 trên vỉa hè phải (x=11.7→14.7, y=-6.0)",0,9,Vũ Văn Thắng
+10,Pedestrian,"Người đi bộ nữ tóc dài áo đen trên vỉa hè phải (x=11.8→14.2, y=-7.0→-7.1)",0,7,Vũ Văn Thắng
+11,Pedestrian,"Người đi bộ áo xám đeo ba lô trên vỉa hè phải (x=11.8→13.4, y=-7.5→-7.6)",0,5,Vũ Văn Thắng
+12,Pedestrian,"Người đi bộ áo vàng sát mép phải khung hình (x=11.4→12.1, y=-8.2→-8.3)",0,2,Vũ Văn Thắng
+13,Pedestrian,"Người đi bộ áo trắng quần sáng màu đi chếch phải (x=19.6→23.4, y=-9.2→-8.8)",0,15,Vũ Văn Thắng
+14,Car,"Ô tô đen mui trần Mercedes SLK KA-PK-59 đỗ lề trái ngược chiều (x=28.1, y=7.1)",10,24,Vũ Văn Thắng
+15,Car,"Ô tô hatchback đen đỗ lề trái phía sau SLK hướng cùng chiều (x=38.8, y=6.6)",0,24,Vũ Văn Thắng
+16,Pedestrian,"Người đi bộ áo xanh than đi ngược chiều sát lề phải (x=35.9→27.4, y=-3.8→-2.8)",0,24,Vũ Văn Thắng
+17,Pedestrian,"Người đi bộ áo đen quần soóc đi ngược chiều giữa nhóm 3 người lề phải (x=36.0→27.7, y=-4.6→-3.5)",0,24,Vũ Văn Thắng
+18,Pedestrian,"Người đi bộ áo sơ mi kẻ đi ngược chiều ngoài cùng bên phải (x=36.0→27.7, y=-5.3→-4.3)",0,24,Vũ Văn Thắng
+19,Pedestrian,"Người đi bộ áo tối màu ở phía xa bên phải gần trạm buýt (x=48.4→47.7, y=-5.1→-5.0)",20,23,Vũ Văn Thắng
+20,Pedestrian,"Người đi bộ áo sáng màu ở phía xa bên phải gần trạm buýt (x=48.7→48.0, y=-6.3→-6.1)",19,23,Vũ Văn Thắng
+21,Car,"Ô tô con đỗ phía xa cuối đường bên trái (x=55.8, y=4.1)",21,24,Vũ Văn Thắng
